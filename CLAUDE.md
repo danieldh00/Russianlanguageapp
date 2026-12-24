@@ -153,3 +153,9 @@ regressie als 'm ook met de vorige commit reproduceert.
   breekt 'де́вять' af tot 'де'.
 - Google Fonts-requests falen in de sandbox; filter die uit assertions.
 - Auto-update staat aan; de Supervisor-store ververst elke 3 uur op :32.
+
+## Extern zoeken en research: Firecrawl
+- Gebruik standaard de Firecrawl-connector voor externe data en research: zoeken op het web, pagina's lezen, gestructureerde data (Alexandria), developer-docs, papers en wetgeving. Dus niet WebSearch, WebFetch of de `web-fetch`-agent.
+- Zijn de Firecrawl-tools deferred, laad ze eerst met ToolSearch (zoekterm `firecrawl`). Geef subagents die extern zoeken dezelfde instructie mee.
+- Alleen terugvallen op andere webtools als Firecrawl ontbreekt, faalt of niet geschikt is (pagina achter een login, lokale pagina). Meld dat in één regel.
+- Zet nooit klantnamen, persoonsgegevens, interne hostnamen of secrets in zoekopdrachten of in `objective`.
